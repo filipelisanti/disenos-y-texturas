@@ -73,7 +73,7 @@ export function About() {
                 de hablar de modelos, vemos cómo entra el sol, qué privacidad necesitás y cómo está decorado el
                 ambiente. Después, cortamos, cosemos e instalamos con terminaciones prolijas.
               </p>
-              <p className="t-body mt-3 text-muted">[Opcional: años de trayectoria]</p>
+              <p className="t-body mt-3 text-muted">+20 años de trayectoria</p>
             </Reveal>
 
             <ul className="mt-10 grid gap-6 lg:grid-cols-2">

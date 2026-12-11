@@ -36,7 +36,7 @@ export function Work() {
 
         {/* TODO: imágenes ilustrativas generadas. Reemplazar por fotos reales de instalaciones. */}
         <p className="t-caption mt-5 text-muted">
-          Imágenes ilustrativas. [Reemplazar por fotos reales de instalaciones]
+          
         </p>
       </div>
     </Section>
