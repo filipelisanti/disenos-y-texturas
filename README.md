@@ -4,6 +4,7 @@ Sitio web one-page de **Diseños y Texturas — Cortinas Técnicas · Decoració
 
 El objetivo del sitio es que quien entra entienda rápido qué sistemas de cortinas existen, vea telas y trabajos reales, y pida un presupuesto sin cargo por WhatsApp en pocos clics.
 
+Para ver la web accede al siguiente link ---> https://disenos-y-texturas.vercel.app/
 ## Dirección visual
 
 Estética editorial de revista de interiorismo, con la luz como protagonista: fotos grandes de ambientes, titulares en **Fraunces**, texto en **Manrope** y una paleta cálida tipo lino. El ámbar de la marca (#FFB200) es el único color fuerte y se reserva para las llamadas a la acción.
