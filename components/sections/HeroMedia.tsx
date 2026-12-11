@@ -8,7 +8,7 @@ type Avail = Record<string, boolean>;
 /** Fondo del hero: poster por CSS (sin salto en SSR) y video elegido con matchMedia. */
 export function HeroMedia({ avail }: { avail: Avail }) {
   const isMobile = useMediaQuery("(max-width: 767px)");
-  const alt = "Living luminoso con cortinas de tela clara que tamizan la luz de la tarde";
+  const alt = "Cortinas de gasa clara moviéndose con la brisa a contraluz del sol de la tarde";
   return (
     <>
       <Media

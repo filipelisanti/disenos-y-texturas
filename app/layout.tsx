@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     title,
     description,
     // Usar una imagen OG propia cuando exista
-    images: [{ url: "/media/hero-cortinas.jpg", width: 1920, height: 1080, alt: "Cortinas a medida de Diseños y Texturas" }],
+    images: [{ url: "/media/hero-cortinas.jpg", width: 1280, height: 720, alt: "Cortinas a medida de Diseños y Texturas" }],
   },
   twitter: { card: "summary_large_image", title, description, images: ["/media/hero-cortinas.jpg"] },
   icons: { icon: "/media/logo-isotipo.png" },

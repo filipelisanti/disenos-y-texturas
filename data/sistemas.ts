@@ -20,7 +20,7 @@ export const sistemas: Sistema[] = [
     tono: "tamiza",
     descripcion: "Paneles de tela planos que se deslizan en un riel. Ideales para ventanales y puertas balcón.",
     idealPara: "Livings, ventanales",
-    imagen: { id: "IMG-07", archivo: "sistema-orientales.jpg", alt: "Paneles orientales de tela clara corridos sobre un ventanal" },
+    imagen: { id: "IMG-07", archivo: "sistema-orientales.jpg", alt: "Paneles orientales de tela clara sobre una puerta balcón de vidrio" },
   },
   {
     id: "rollers",
@@ -74,7 +74,7 @@ export const sistemas: Sistema[] = [
     tono: "mixto",
     descripcion: "Subí y bajá tus cortinas con un control, sin cadenas a la vista.",
     idealPara: "Ventanas altas o grandes",
-    imagen: { id: "IMG-09", archivo: "sistema-motorizada.jpg", alt: "Cortina motorizada subiendo en un ventanal alto" },
+    imagen: { id: "IMG-09", archivo: "sistema-motorizada.jpg", alt: "Cortina roller motorizada bajando sobre una ventana al atardecer" },
     video: { id: "VID-03", archivo: "sistema-motorizada.mp4" },
   },
 ];

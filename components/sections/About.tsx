@@ -46,7 +46,7 @@ export function About() {
                   id="IMG-10"
                   file="asesoramiento.jpg"
                   available={hasMedia("asesoramiento.jpg")}
-                  alt="Asesora mostrando muestras de tela junto a una ventana con luz natural"
+                  alt="Manos comparando muestras de tela sobre una mesa junto a la ventana"
                   sizes="(min-width: 1024px) 500px, 85vw"
                   className="panel-mask aspect-[4/5]"
                 />

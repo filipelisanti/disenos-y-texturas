@@ -21,7 +21,7 @@ export function Process() {
                   id="IMG-18"
                   file="instalacion.jpg"
                   available={hasMedia("instalacion.jpg")}
-                  alt="Instalador colocando el riel de una cortina en un ventanal"
+                  alt="Instalador subido a una escalera fijando el soporte de una cortina roller"
                   sizes="(min-width: 1024px) 500px, 90vw"
                   className="panel-mask aspect-[4/5]"
                 />
