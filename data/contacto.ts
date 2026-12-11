@@ -7,7 +7,7 @@ export const contacto = {
   instagram: "https://www.instagram.com/dytexturas/",
   instagramHandle: "@dytexturas",
   zona: "Zona Sur del Gran Buenos Aires y CABA",
-  zonaDetalle: "[Partidos y barrios a confirmar]",
+  zonaDetalle: "",
   distribuidor: "Distribuidor Oficial Privasol",
   mensajeBase: "Hola Diseños y Texturas, quiero pedir un presupuesto sin cargo.",
 } as const;

@@ -7,7 +7,7 @@ export const pasos: Paso[] = [
   },
   {
     titulo: "Visita y medición",
-    texto: "Coordinamos una visita para medir y ver cómo entra la luz. [Confirmar costo y zonas de visita].",
+    texto: "Coordinamos una visita para medir y ver cómo entra la luz.",
   },
   {
     titulo: "Elegí sistema y tela",
@@ -15,7 +15,7 @@ export const pasos: Paso[] = [
   },
   {
     titulo: "Confección a medida",
-    texto: "Fabricamos cada cortina con las medidas exactas de tu ventana. [Plazo estimado: X días].",
+    texto: "Fabricamos cada cortina con las medidas exactas de tu ventana.",
   },
   {
     titulo: "Instalación profesional",
